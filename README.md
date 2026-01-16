@@ -1,16 +1,51 @@
-# instagram
+# 🔍 Instagram Account Search App
 
-A new Flutter project.
+A Flutter application that allows users to search for Instagram accounts and view their details using an API.  
+This project was built to practice **HTTP requests** and handling **API data** in Flutter.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
+- 🔎 Search for any Instagram account by username
+- 📄 View account details:
+  - Profile picture
+  - Full name
+  - Bio
+  - Number of followers / following
+  - Number of posts
+- ⚡ Responsive and clean UI
+- 🌐 Fetch data from API using **HTTP requests**
+- 🧩 State management (setState / Bloc optional)
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Tech Stack
+- **Flutter**
+- **Dart**
+- **HTTP package** (`http`)
+- **JSON parsing**
+- Optional: **Bloc/Cubit** for state management
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Flutter SDK
+- Android Studio or VS Code
+- Emulator or real device
+
+### Installation
+```bash
+git clone https://github.com/Ahmed2004abdelal/InstagramAccountSearch.git
+cd InstagramAccountSearch
+flutter pub get
+flutter run
+lib/
+ ├── core/           # Colors, theme, constants
+ ├── features/
+ │    └── search/
+ │         ├── data/     # API & models
+ │         ├── logic/    # State management
+ │         └── ui/       # Screens
+ └── main.dart
